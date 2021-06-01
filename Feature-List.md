@@ -9,13 +9,19 @@
 
 ## Hosting on Heroku
 
-## User-team and User-player collections
-- Users can follows teams and players with a collection of 'team cards' and 'player cards' that feature current player/team info, statistics, related news, and more data.  Users can add and delete cards from their collection.  
-## User-team and user-player decks
-- Users can create different 'decks', add to decks, edit decks and remove entire decks
+## User-player collections
+
+- Users collect player cards that feature current player info, statistics, related news, and more data.  Users can add and delete cards from their collection up to a limit of 10.  Within a league, only one user can own a card of a given player.
+
+## User to user trades
+- Users can trade cards within their league to other owners, one card for one card.  
+
 ## Likes
-- Users can like other users collections, decks and cards.  
+
+- Users can like other users cards.  
+
 ## Comments
+
 -- Users can comment on other users cards. 
 
 ## Stretch
