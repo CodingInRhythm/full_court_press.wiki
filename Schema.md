@@ -11,6 +11,23 @@
 | hashed_password | varchar   | not null, unique       |
 | created_at      | timestamp | not null               |
 
+## **`leagues`**
+
+| Column Data | data type | details       |
+|-------------|-----------|---------------|
+| id          | int       | pk, increment |
+| name        | varchar   | not null      |
+
+## **`league_members`**
+
+| Column Data | data type | details    |
+|-------------|-----------|------------|
+| league_id   | int       | foreignkey |
+| user_id     | int       | foreignkey |
+
+Ref: league_id > leagues.id
+Ref: user_is > users.id
+
 ## **`players`**
 
 | Column Data | data type | details                |
@@ -35,9 +52,11 @@ Ref: owner > user.id
 | user_id     | int       | not null, foreignkey   |
 | player_id   | int       | not null, foreignkey   |
 | name        | varchar   | not null               |
+| league_id   | int       | not null, foreignkey   |
 
 Ref: user_id > users.id
 Ref: player_id > players.id
+Ref: league_id > leagues.id
 
 ## **`user_player_card`**
 
@@ -46,9 +65,11 @@ Ref: player_id > players.id
 | id          | int       | primary key, increment |
 | user_id     | int       | not null, foreignkey   |
 | player_id   | int       | not null, foreignkey   |
+| league_id   | int       | not null, foreignkey   |  
 
 Ref: user_id > users.id
 Ref: player_id > players.id
+Ref: league_id > leagues.id
 
 ## **`card_comments`**
 
