@@ -1,0 +1,15 @@
+- NavBar
+- SplashPage
+- LoginPage
+- SignupPage
+- MainUI
+- Sidebar
+- TeamsList
+  - Will render links to RosterComponent for each team
+- RosterComponent
+  - Will map over team and render PlayerCard components for each item
+- PlayerCard
+  - Will use dB to create card with player image, team image, stats and comments/likes
+- LikeCounter
+- CommentsDisplay
+- Search
