@@ -33,7 +33,6 @@ Ref: user_is > users.id
 | Column Data | data type | details                |
 |-------------|-----------|------------------------|
 | id          | int       | primary key, increment |
-| owner       | int       | not null, foreignkey   |
 | name        | varchar   | not null               |
 | position    | varchar   | not null               |
 | ppg         | float     | not null               |
@@ -42,9 +41,9 @@ Ref: user_is > users.id
 | photo       | text      |                        |
 | team_photo  | text      |                        |
 
-Ref: owner > user.id
 
-## **`user_team`**
+
+## **`user_teams`**
 
 | Column Data | data type | details                |
 |-------------|-----------|------------------------|
@@ -71,24 +70,24 @@ Ref: user_id > users.id
 Ref: player_id > players.id
 Ref: league_id > leagues.id
 
-## **`card_comments`**
+## **`team_comments`**
 
 | Column Data | data type | details                |
 |-------------|-----------|------------------------|
 | id          | int       | primary key, increment |
 | author_id   | int       | not null, foreignkey   |
-| card_id     | int       | not null, foreignkey   |
+| team_id     | int       | not null, foreignkey   |
 | comment     | varchar   | not null               |
 
 Ref: author_id > users.id
-Ref: card_id > user_player_card.id
+Ref: team_id > user_teams.id
 
-## **`card_likes`**
+## **`team_likes`**
 
 | Column Data         | data type | details              |
 |---------------------|-----------|----------------------|
-| user_player_card_id | int       | not null, foreignkey |
+| user_team_id        | int       | not null, foreignkey |
 | author_id           | int       | not null, foreignkey |
 
-Ref: user_player_card_id > user_player_card.id
+Ref: user_team_id > user_teams.id
 Ref: author_id > author.id
