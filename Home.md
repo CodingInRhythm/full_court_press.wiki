@@ -13,4 +13,4 @@ Routes that return an interactive HTML page.
 ### [Components](https://github.com/CodingInRhythm/full_court_press/wiki/Components)
 Components that frontend that will consume interaction with API routes
 
-[DBDiagram](https://dbdiagram.io/d/60b44091b29a09603d17343a)
+### Link to Db Diagram: [DBDiagram](https://dbdiagram.io/d/60b44091b29a09603d17343a)
