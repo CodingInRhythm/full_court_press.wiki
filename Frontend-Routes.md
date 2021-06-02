@@ -13,12 +13,12 @@
 ## `/`
 ### This page displays a splash page
 
-## '/home
-### This page displays a users home page including a display of their entire connection (just show decks or just individual cards?)
+## '/home`
+### This page displays a users home page including a sidebar with a selected league and other teams in that league
 
-## `/home/decks/id
-###  This page displays an individual user deck (AKA Team)
+## `/home/teams/id`
+###  This page displays the players on a given team.  
 
-## `/home/players/id
-### This page displays a users player card for a specified player.
+## `/home/players/id`
+### This page displays a player card for a specified player.
 
