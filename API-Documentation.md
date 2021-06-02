@@ -22,9 +22,9 @@
     - Gets all of users leagues
 - GET /api/leagues/:id
     - Gets data associated with league
-- POST /api/leagues/add
+- POST /api/leagues/
     - Adds league to users' leagues
-- DELETE /api/leagues/remove
+- DELETE /api/leagues/:id
     - Removes league from users' leagues
 
 ## Teams
@@ -32,34 +32,30 @@
 - GET /api/teams 
     - Gets all of users teams
 - GET /api/teams/:id
-    - Gets data associated with team
-- POST /api/teams/add
-    - Adds team to users' teams
-- DELETE /api/teams/remove
-    - Removes team from users' teams
+    - Gets data associated with single team
 
+## Player_Cards
 
-## Athletes
-
-- GET /api/athletes 
-    - Gets all of users athletes
-- GET /api/athletes/:id
+- GET /api/user_player_cards
+    - Gets all of leagues players
+- GET /api/user_player_cards/:id
     -Gets data associated with athlete
-- POST /api/athletes/add
-    - Adds athlete to users' athletes
-- DELETE /api/teams/remove
-    - Removes athlete from users' athletes
+- PUT /api/user_player_cards
+    - Add/remove player from users collection
 
-## Articles
+## Card_Comments
 
-- GET /api/articles
-    - Gets all articles
-- GET /api/articles/:id
-    - Gets single article
-- POST /api/articles/add
-    - Adds article to users' list
-- DELETE /api/articles/remove
-    - Removes article from users' list
+- GET /api/user_player_cards/:id/card_comments/
+    - Gets all comments on single card
+- GET /api/card_comments/:id
+    - Gets single comment
+- POST /api/card_comments
+    - Post single comment
+- PUT /api/card_comments/:id
+    - Edit single comment
+- DELETE /api/card_comments/:id
+    - DELETE single comment
+
 
 
 
