@@ -43,19 +43,19 @@ Ref: user_is > users.id
 
 
 
-## **`user_teams`**
+## **`teams`**
 
 | Column Data | data type | details                |
 |-------------|-----------|------------------------|
 | id          | int       | primary key, increment |
 | user_id     | int       | not null, foreignkey   |
-| player_id   | int       | not null, foreignkey   |
 | name        | varchar   | not null               |
 | league_id   | int       | not null, foreignkey   |
 
 Ref: user_id > users.id
 Ref: player_id > players.id
 Ref: league_id > leagues.id
+Limit number of entries per league in model
 
 ## **`user_player_card`**
 
