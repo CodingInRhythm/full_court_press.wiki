@@ -65,10 +65,12 @@ Ref: league_id > leagues.id
 | user_id     | int       | not null, foreignkey   |
 | player_id   | int       | not null, foreignkey   |
 | league_id   | int       | not null, foreignkey   |  
+| team_id     | int       | not null, foreignkey  |
 
 Ref: user_id > users.id
 Ref: player_id > players.id
 Ref: league_id > leagues.id
+Ref: team_id > teams.id
 Unique: (player_id, league_id)
 
 ## **`team_comments`**
