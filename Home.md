@@ -10,3 +10,5 @@ Postgresql Database schema
 API routes that return JSON and will be used by frontend routes to access the DB via the backend server.
 ### [Frontend Routes](https://github.com/CodingInRhythm/full_court_press/wiki/Frontend-Routes)
 Routes that return an interactive HTML page. 
+### [Components](https://github.com/CodingInRhythm/full_court_press/wiki/Components)
+Components that frontend that will consume interaction with API routes
