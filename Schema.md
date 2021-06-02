@@ -69,6 +69,7 @@ Ref: league_id > leagues.id
 Ref: user_id > users.id
 Ref: player_id > players.id
 Ref: league_id > leagues.id
+Unique: (player_id, league_id)
 
 ## **`team_comments`**
 
